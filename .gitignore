@@ -6,6 +6,7 @@ __pycache__/
 .venv/
 
 # Generated reports
+Reports/*.csv
 reports/*.csv
 
 # IDE settings

@@ -78,4 +78,8 @@ The analyzer generates a CSV report containing:
 
 This project was developed as a practical learning exercise to strengthen skills in Python programming, cybersecurity fundamentals, log analysis, and automated testing.
 
-**Note:** LogWatch is an educational log-analysis project. Its detection rules are illustrative and do not constitute a production intrusion detection system.
+# **Note:** LogWatch is an educational log-analysis project. Its detection rules are illustrative and do not constitute a production intrusion detection system.
+
+# LogWatch-Security-Log-Analyzer
+
+A Python-based security log analyzer that detects suspicious authentication activity and potential brute-force attempts.
