@@ -1,0 +1,8 @@
+2026-12-01 08:30:12 INFO Login successful for user admin from 192.168.1.10
+2026-12-01 08:31:45 FAILED Login failed for user admin from 192.168.1.50
+2026-12-01 08:31:50 FAILED Login failed for user admin from 192.168.1.50
+2026-12-01 08:31:55 FAILED Login failed for user admin from 192.168.1.50
+2026-12-01 08:32:10 INFO Login successful for user yassmine from 192.168.1.20
+2026-12-01 08:35:22 FAILED Login failed for user root from 10.0.0.15
+2026-12-01 08:35:30 FAILED Login failed for user root from 10.0.0.15
+2026-12-01 08:40:00 INFO Login successful for user admin from 192.168.1.10
